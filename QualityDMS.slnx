@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QualityDMS.Application/QualityDMS.Application.csproj" />
+    <Project Path="src/QualityDMS.Domain/QualityDMS.Domain.csproj" />
+    <Project Path="src/QualityDMS.Infrastructure/QualityDMS.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="CalidadSYS/CalidadSYS.csproj" />
+</Solution>
